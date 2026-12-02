@@ -1,7 +1,6 @@
-// TODO: Поменяй имя модуля github.com/student/week_1 на своё и обнови все импорты
-module github.com/student/payment
+module github.com/Stefani913/payment
 
-go 1.26.0
+go 1.27.4
 
 require google.golang.org/grpc v1.79.2
 
@@ -15,4 +14,4 @@ require (
 	google.golang.org/protobuf v1.36.11 // indirect
 )
 
-replace github.com/student/shared => ../shared
+replace github.com/Stefani913/shared => ../shared

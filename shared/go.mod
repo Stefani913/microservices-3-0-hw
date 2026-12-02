@@ -1,7 +1,6 @@
-// TODO: Поменяй имя модуля github.com/student на своё и обнови все импорты
-module github.com/student/shared
+module github.com/Stefani913/shared
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/go-faster/errors v0.7.1

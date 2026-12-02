@@ -1,7 +1,6 @@
-// TODO: Поменяй имя модуля github.com/student на своё и обнови все импорты
-module github.com/student/inventory
+module github.com/Stefani913/inventory
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/google/uuid v1.6.0
@@ -18,4 +17,4 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260226221140-a57be14db171 // indirect
 )
 
-replace github.com/student/shared => ../shared
+replace github.com/Stefani913/shared => ../shared

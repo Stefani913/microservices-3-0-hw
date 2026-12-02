@@ -1,7 +1,6 @@
-// TODO: Поменяй имя модуля github.com/student на своё и обнови все импорты
-module github.com/student/order
+module github.com/Stefani913/order
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/google/uuid v1.6.0
@@ -25,8 +24,8 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace github.com/student/shared => ../shared
+replace github.com/Stefani913/shared => ../shared
 
-replace github.com/student/inventory => ../inventory
+replace github.com/Stefani913/inventory => ../inventory
 
-replace github.com/student/payment => ../payment
+replace github.com/Stefani913/payment => ../payment
